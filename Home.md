@@ -117,5 +117,5 @@ Used in **Etherscan** and **Blockscout** as embedded SmartMuv Cards.
 ## 📎 Documentation Index
 - [Tool Guide (README)](https://github.com/NextKore/SmartMuv/blob/master/README.md)
 - [Public API Reference](https://github.com/NextKore/smartmuv-api-etherscan/blob/main/README.md)
-- [Architecture Overview](Architecture.md)
+- [Architecture Overview](https://github.com/NextKore/SmartMuv/wiki/Architecture)
 - [AI Agent Documentation](AI_Agent.md)
