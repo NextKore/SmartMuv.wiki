@@ -12,7 +12,7 @@ SmartMuv is a **Smart Contract Deep Storage & Data Analysis Platform** that enab
 
 ---
 
-## 🧩 Core Components
+## Core Components
 
 ### 1. **Frontend Layer (Explorer UI)**
 - Displays contract analytics: storage layout, storage data, mapping data query, and proxy contracts.
