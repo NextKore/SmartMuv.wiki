@@ -85,4 +85,4 @@ The SmartMuv platform combines blockchain data indexing, deep storage analysis, 
 - **AI Agent + MCP Server** enable Gemini-powered reasoning using SmartMuv’s smart contract data.
 - **Nodes Infra & APIs** connect directly with EVM chains for live data ingestion.
 
-<img width="1043" height="737" alt="smartmuv_architecture" src="https://github.com/user-attachments/assets/6348ae63-6ac5-45c6-944a-616b6adb877b" />
+<img width="1043" height="736" alt="smartmuv_architecture" src="https://github.com/user-attachments/assets/a4dead75-87b6-45e7-8483-7edeee5e61ec" />
