@@ -17,7 +17,7 @@ SmartMuv is a **Smart Contract Deep Storage & Data Analysis Platform** that enab
 ### 1. **Frontend Layer (Explorer UI)**
 - Displays contract analytics: storage layout, storage data, mapping data query, and proxy contracts.
 
-### 2. **Backend Layer **
+### 2. **Backend Layer**
 - Handles contract data queries and API calls.
 - Integrates with MongoDB for storing analysis results.
 - Exposes REST endpoints for frontend, third-party integrations, and internal automation.
