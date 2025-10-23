@@ -2,7 +2,7 @@
 
 Welcome to the **SmartMuv** GitHub Wiki — your guide to understanding, deploying, and integrating the SmartMuv platform.
 
-
+**Website**: **https://smartmuv.app**
 
 ---
 
@@ -92,7 +92,10 @@ Input: Explain storage structure of proxy contract X.
 Output: Contract X delegates calls to implementation Y. Storage slot 0 maps admin address...
 ```
 
+## 🗄️ MCP Server
+SmartMuv MCP server for AI agents is publicly available for testing at **[api.smartmuv.app/mcp](https://api.smartmuv.app/mcp)**
 
+Here is the link to one of the use cases of our MCP server: https://claude.ai/share/e718bd8d-57d1-4d5d-a495-deda32d0a0bf
 
 ---
 
@@ -108,7 +111,7 @@ Publicly available at **[explorer.smartmuv.app](https://explorer.smartmuv.app)**
 - AI Q&A for reasoning
 
 ### Integration
-Used in **Etherscan** and **Blockscout** as embedded SmartMuv Cards.
+SmartMuv Explorer data is being used in **Etherscan** and **Blockscout** as embedded Cards.
 
 
 
